@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/images/app.ico" />
+    <script src="./cad-config.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>宇星 CAD 本地版</title>
+    <meta
+      name="description"
+      content="宇星 CAD 本地版，直接在浏览器中打开、编辑并保存本地 DWG / DXF 图纸。"
+    />
+    <style>
+      html,
+      body,
+      #app {
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+        background: #1e1e2f;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/local-main.ts"></script>
+  </body>
+</html>
